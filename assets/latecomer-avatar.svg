@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+<defs><radialGradient id="bg"><stop stop-color="#293b18"/><stop offset="1" stop-color="#080a07"/></radialGradient><linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55594d"/><stop offset="1" stop-color="#171a15"/></linearGradient><linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d8cbb7"/><stop offset="1" stop-color="#857d70"/></linearGradient></defs>
+<circle cx="320" cy="320" r="310" fill="url(#bg)"/><circle cx="320" cy="320" r="286" fill="none" stroke="#c8ff36" stroke-width="12" stroke-dasharray="34 12"/><g opacity=".35" stroke="#c8ff36" stroke-width="5"><path d="M75 450V330h26v120M130 450V260h26v190M484 450V210h26v240M536 450V150h26v300"/><path d="M75 290l55-70 54 28 65-96 67 35 70-105 60 60 50-32" fill="none"/></g>
+<path d="M100 560Q115 355 190 300L155 230Q160 90 320 66Q480 90 485 230L450 300Q525 355 540 560Z" fill="url(#hood)" stroke="#858a76" stroke-width="9"/>
+<path d="M185 260Q185 130 320 120Q455 130 455 260L430 380Q395 460 320 462Q245 460 210 380Z" fill="url(#face)" stroke="#5d5b50" stroke-width="8"/>
+<path d="M174 285Q170 130 320 112Q470 130 466 285L426 226Q385 194 320 202Q250 194 210 226Z" fill="#171a15"/>
+<path d="M220 306Q256 283 290 307M350 307Q385 283 420 306" fill="none" stroke="#332e29" stroke-width="17" stroke-linecap="round"/>
+<path d="M225 331Q260 344 290 329M350 329Q382 344 415 331" fill="none" stroke="#e65d55" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="260" cy="330" rx="13" ry="9" fill="#c8ff36"/><ellipse cx="385" cy="330" rx="13" ry="9" fill="#c8ff36"/>
+<path d="M319 326L305 378L331 384" fill="none" stroke="#6b5c4c" stroke-width="8" stroke-linecap="round"/><path d="M270 414Q320 394 370 414" fill="none" stroke="#4c3b35" stroke-width="9" stroke-linecap="round"/>
+<path d="M215 470Q320 520 425 470" fill="none" stroke="#a8aa98" stroke-width="9"/><path d="M240 485L320 555L400 485" fill="none" stroke="#0a0c08" stroke-width="23"/>
+<g fill="#c8ff36" font-family="monospace" font-weight="bold"><text x="320" y="602" text-anchor="middle" font-size="26" letter-spacing="7">LATE AGAIN</text></g>
+</svg>
