@@ -1,35 +1,33 @@
-# MISSED IT
+# LATE AGAIN
 
-**WE MISSED EVERYTHING. WE'RE STILL HERE.**
+**TOO LATE. STILL HERE.**
 
-MISSED IT is a community-first crypto meme project for people who missed BTC, DOGE, SHIB and PEPE, bought tops, sold bottoms — and are still here.
+A Solana meme-token project and community for crypto latecomers: missed pumps, bad entries, early exits — and people who keep showing up.
 
-The community comes first. The token is optional. No promises of returns, no fake hype, and no pressure to buy.
+- **Name:** LATE AGAIN
+- **Proposed ticker:** $L8AG (must be checked against actual on-chain metadata)
+- **Network:** Solana
+- **Launch platform:** Pump.fun
+- **Mascot:** THE LATECOMER
+- **Style:** dark grunge, acid green, charcoal, warning red
 
 ## Website
+- [index.html](./index.html)
+- [Mascot avatar](./assets/latecomer-avatar.svg)
 
-The project website is the root [index.html](./index.html).
+## Documents
+- [Brand & Community Playbook](./docs/LATE-AGAIN-BRAND-AND-COMMUNITY.md)
+- [Founder Transparency Charter](./docs/LATE-AGAIN-TRANSPARENCY-CHARTER.md)
 
-## Project documents
+## Founder transparency
+- Maximum cumulative personal token-purchase spend: **US$5 total**.
+- No free founder allocation, team reserve or private presale.
+- Disclose founder-controlled wallets, actual holdings, purchases, transfers and sales.
+- Disclose Pump.fun creator rewards and platform fees separately.
+- No fake volume, followers, fabricated partnerships or guaranteed returns.
+- Unknown facts stay marked **NOT VERIFIED**.
 
-- [Brand & Community Concept](./docs/MISSED-IT-BRAND-AND-COMMUNITY.md)
-- [Founder & Community Transparency Charter](./docs/MISSED-IT-FOUNDER-TRANSPARENCY-CHARTER.md)
+The $5 cap is a public commitment, not proof of completed transactions. Creator rewards and platform fees are separate.
 
-## Current status
-
-This repository contains the brand concept, static website prototype, and proposed transparency rules. It does **not** claim that a token has launched, a contract exists, liquidity is live, or any market performance has occurred.
-
-## Principles
-
-- Community before token.
-- Maximum US$5 cumulative personal token-purchase spend by the founder, as a proposed cap.
-- No free founder allocation, team reserve, or private presale.
-- Disclose relevant founder wallets, actual holdings, transactions, and any creator rewards.
-- No fake volume, fake followers, fabricated partnerships, or guaranteed returns.
-- Mark unknown facts as **NOT VERIFIED**.
-
-See the transparency charter for the full proposed commitments and launch checklist.
-
----
-
-**WE'RE NOT DONE.**
+## Verification status
+The founder has stated that the token has been created. The exact mint address, Pump.fun URL, on-chain ticker, supply, liquidity, holder count and creator reward settings have not yet been verified for this repository. Do not trade from an unverified or lookalike link.
